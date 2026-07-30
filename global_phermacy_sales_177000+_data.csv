@@ -1,0 +1,571 @@
+﻿year,region,country,category,Total_Sales
+2021,Africa,Nigeria,Antibiotic,13889517.67
+2020,Middle East,UAE,Cough_Cold,13862882.32
+2020,Oceania,Australia,Antipyretic,13532918.79
+2020,Middle East,UAE,Antipyretic,13441485.72
+2020,South America,Brazil,Antipyretic,13225030.66
+2020,Oceania,New Zealand,Antibiotic,13002627.10
+2021,Middle East,UAE,Antibiotic,12589461.65
+2021,Oceania,Australia,Chronic,12505827.45
+2021,South America,Argentina,Antibiotic,12502121.24
+2021,North America,Canada,Cough_Cold,12500593.44
+2021,South America,Brazil,Antibiotic,12256275.89
+2021,Oceania,New Zealand,Cough_Cold,12253270.22
+2020,Oceania,New Zealand,Vitamin,12192738.80
+2021,South America,Brazil,Vitamin,12123496.68
+2020,South America,Argentina,Cough_Cold,12094887.75
+2021,South America,Brazil,Cough_Cold,12075535.29
+2020,North America,Canada,Chronic,12069760.88
+2020,Oceania,New Zealand,Cough_Cold,12064218.96
+2020,South America,Argentina,Vitamin,12060900.40
+2020,Middle East,Saudi Arabia,Cough_Cold,12057733.04
+2021,North America,Canada,Antipyretic,12044540.77
+2021,Africa,Nigeria,Cough_Cold,12041568.64
+2020,Africa,Kenya,Antipyretic,12015870.66
+2020,Africa,Kenya,Chronic,11978222.84
+2021,South America,Argentina,Cough_Cold,11971638.12
+2020,Africa,Kenya,Cough_Cold,11949517.86
+2020,South America,Argentina,Antipyretic,11922819.50
+2021,North America,USA,Antibiotic,11899967.90
+2020,North America,Canada,Antibiotic,11881577.22
+2020,Middle East,UAE,Vitamin,11873253.86
+2021,Africa,Kenya,Vitamin,11871175.42
+2020,South America,Brazil,Vitamin,11860393.06
+2021,Oceania,Australia,Antipyretic,11860017.59
+2020,North America,Canada,Antipyretic,11857441.80
+2021,South America,Brazil,Chronic,11852560.12
+2020,North America,Canada,Vitamin,11807604.07
+2021,North America,USA,Vitamin,11805769.30
+2020,Oceania,New Zealand,Chronic,11793467.34
+2021,South America,Brazil,Antipyretic,11792949.86
+2021,Africa,Nigeria,Vitamin,11748984.54
+2021,Middle East,UAE,Cough_Cold,11740619.61
+2020,Middle East,Saudi Arabia,Antibiotic,11739043.14
+2020,North America,Canada,Cough_Cold,11730623.84
+2020,South America,Brazil,Chronic,11658569.31
+2021,Middle East,Saudi Arabia,Vitamin,11643778.62
+2020,North America,USA,Antipyretic,11573359.31
+2021,Africa,Nigeria,Antipyretic,11559952.68
+2020,Africa,Nigeria,Antipyretic,11536002.54
+2020,Africa,Nigeria,Cough_Cold,11535303.81
+2020,Middle East,UAE,Chronic,11478393.96
+2021,North America,USA,Chronic,11471163.30
+2020,Africa,Nigeria,Vitamin,11450289.70
+2020,North America,USA,Antibiotic,11448711.21
+2021,Oceania,Australia,Vitamin,11442514.11
+2021,Middle East,UAE,Antipyretic,11438172.36
+2020,South America,Argentina,Antibiotic,11435269.61
+2021,Oceania,Australia,Cough_Cold,11422860.10
+2021,Middle East,UAE,Chronic,11372568.49
+2020,North America,USA,Vitamin,11357394.52
+2021,North America,Canada,Vitamin,11338522.96
+2021,South America,Argentina,Chronic,11308173.91
+2021,Africa,Nigeria,Chronic,11305768.50
+2021,South America,Argentina,Antipyretic,11301480.16
+2021,Middle East,Saudi Arabia,Chronic,11292114.63
+2021,Middle East,UAE,Vitamin,11263261.99
+2020,Oceania,Australia,Cough_Cold,11186192.54
+2021,North America,USA,Cough_Cold,11150087.76
+2020,Africa,Nigeria,Antibiotic,11114795.72
+2020,North America,USA,Cough_Cold,11094347.63
+2021,Oceania,New Zealand,Antipyretic,11033107.40
+2021,Africa,Kenya,Cough_Cold,10997752.68
+2021,Oceania,New Zealand,Vitamin,10994702.48
+2021,Oceania,New Zealand,Antibiotic,10972414.89
+2021,Middle East,Saudi Arabia,Antipyretic,10966089.70
+2021,North America,Canada,Antibiotic,10962433.43
+2020,Africa,Kenya,Antibiotic,10951730.04
+2020,South America,Argentina,Chronic,10950614.84
+2020,Middle East,Saudi Arabia,Chronic,10926033.72
+2020,Middle East,Saudi Arabia,Vitamin,10906451.02
+2020,Oceania,Australia,Vitamin,10890287.64
+2021,North America,Canada,Chronic,10841514.12
+2021,Africa,Kenya,Chronic,10825552.66
+2021,North America,USA,Antipyretic,10805013.89
+2020,North America,USA,Chronic,10766590.59
+2020,South America,Brazil,Cough_Cold,10731544.71
+2020,Middle East,UAE,Antibiotic,10671016.70
+2021,Middle East,Saudi Arabia,Cough_Cold,10652152.20
+2020,Africa,Kenya,Vitamin,10651227.67
+2020,South America,Brazil,Antibiotic,10650686.63
+2021,Oceania,Australia,Antibiotic,10647008.54
+2021,South America,Argentina,Vitamin,10640987.35
+2020,Oceania,Australia,Chronic,10627261.75
+2020,Middle East,Saudi Arabia,Antipyretic,10578231.23
+2021,Africa,Kenya,Antipyretic,10486277.63
+2021,Oceania,New Zealand,Chronic,10482224.30
+2020,Africa,Nigeria,Chronic,10394416.92
+2021,Middle East,Saudi Arabia,Antibiotic,10327574.26
+2021,Africa,Kenya,Antibiotic,10145792.20
+2020,Oceania,Australia,Antibiotic,9918128.30
+2020,Oceania,New Zealand,Antipyretic,9372965.39
+2021,Europe,Germany,Vitamin,9365183.63
+2021,East Asia,Japan,Antipyretic,9325981.55
+2021,Europe,Germany,Antipyretic,9229578.31
+2021,East Asia,China,Chronic,8721044.12
+2021,South Asia,Sri Lanka,Antibiotic,8696030.76
+2020,East Asia,South Korea,Antipyretic,8601183.33
+2020,East Asia,Japan,Chronic,8561711.45
+2020,Europe,France,Cough_Cold,8541848.85
+2021,East Asia,South Korea,Antibiotic,8532689.60
+2020,South Asia,Bangladesh,Cough_Cold,8473460.23
+2020,Europe,Germany,Cough_Cold,8452915.80
+2020,South Asia,Sri Lanka,Antibiotic,8429833.75
+2020,East Asia,Japan,Antibiotic,8378488.73
+2024,South America,Brazil,Antipyretic,8353886.28
+2021,Europe,France,Cough_Cold,8308017.51
+2025,Africa,Kenya,Antipyretic,8297429.16
+2020,South Asia,Sri Lanka,Chronic,8273706.04
+2021,Europe,Germany,Chronic,8270822.03
+2021,East Asia,South Korea,Cough_Cold,8265351.61
+2020,Europe,France,Vitamin,8247625.85
+2021,Europe,UK,Antibiotic,8170481.60
+2020,Europe,France,Antibiotic,8151478.05
+2021,Europe,France,Chronic,8139712.69
+2025,Middle East,Saudi Arabia,Antipyretic,8139277.71
+2020,East Asia,China,Chronic,8122435.49
+2020,East Asia,China,Antibiotic,8115928.79
+2023,North America,USA,Antibiotic,8081933.57
+2023,North America,USA,Antipyretic,8073714.84
+2023,Africa,Kenya,Vitamin,8046212.75
+2023,Oceania,Australia,Chronic,8038014.46
+2023,Africa,Nigeria,Cough_Cold,8028362.95
+2020,East Asia,South Korea,Vitamin,8021739.53
+2024,Middle East,Saudi Arabia,Chronic,8015102.46
+2024,Oceania,New Zealand,Antibiotic,7998293.99
+2021,Europe,France,Vitamin,7989238.75
+2024,Oceania,Australia,Chronic,7956700.26
+2023,North America,Canada,Vitamin,7936412.73
+2020,South Asia,Bangladesh,Vitamin,7932251.69
+2023,Oceania,New Zealand,Antipyretic,7924514.11
+2020,Europe,UK,Antibiotic,7909892.66
+2021,Europe,UK,Chronic,7907093.81
+2024,North America,USA,Chronic,7894738.02
+2025,North America,Canada,Antipyretic,7890788.52
+2022,South America,Brazil,Chronic,7874225.07
+2020,East Asia,South Korea,Antibiotic,7867635.13
+2020,Europe,UK,Antipyretic,7854776.10
+2022,North America,Canada,Antipyretic,7844074.23
+2024,South America,Brazil,Chronic,7841284.30
+2020,South Asia,Bangladesh,Antipyretic,7834280.54
+2025,Middle East,Saudi Arabia,Vitamin,7833149.14
+2020,South Asia,India,Antibiotic,7829152.50
+2020,Europe,Germany,Vitamin,7824042.13
+2021,South Asia,India,Vitamin,7814187.74
+2020,Europe,Germany,Antipyretic,7812678.27
+2024,North America,Canada,Antipyretic,7808638.60
+2024,Africa,Nigeria,Antibiotic,7799403.97
+2020,East Asia,China,Antipyretic,7797258.29
+2021,East Asia,Japan,Vitamin,7790556.24
+2025,Middle East,Saudi Arabia,Cough_Cold,7763666.42
+2021,East Asia,China,Vitamin,7763544.36
+2022,Africa,Nigeria,Cough_Cold,7739759.74
+2022,Middle East,Saudi Arabia,Antibiotic,7738474.67
+2021,East Asia,China,Antipyretic,7737640.94
+2025,Middle East,UAE,Antibiotic,7732845.95
+2023,Middle East,Saudi Arabia,Vitamin,7730063.30
+2022,Middle East,UAE,Cough_Cold,7722951.11
+2024,South America,Brazil,Antibiotic,7722926.92
+2021,East Asia,China,Antibiotic,7721213.40
+2021,Europe,France,Antibiotic,7700484.69
+2020,Europe,Germany,Chronic,7699009.62
+2021,South Asia,Bangladesh,Antipyretic,7698101.86
+2023,Middle East,UAE,Antipyretic,7696637.65
+2025,South America,Argentina,Cough_Cold,7682726.92
+2025,Oceania,New Zealand,Antipyretic,7675795.62
+2025,North America,USA,Antibiotic,7665146.89
+2021,South Asia,Bangladesh,Antibiotic,7656898.68
+2022,Oceania,Australia,Chronic,7609603.85
+2024,South America,Brazil,Vitamin,7593067.58
+2023,Africa,Kenya,Antipyretic,7567085.34
+2021,South Asia,Sri Lanka,Vitamin,7557260.46
+2024,Africa,Kenya,Antipyretic,7553773.98
+2025,South America,Brazil,Antibiotic,7552485.36
+2022,Middle East,Saudi Arabia,Chronic,7546750.71
+2022,South America,Brazil,Vitamin,7543322.64
+2024,Oceania,New Zealand,Chronic,7538969.87
+2023,Middle East,Saudi Arabia,Chronic,7530681.22
+2023,Africa,Kenya,Chronic,7527131.01
+2022,Africa,Kenya,Vitamin,7526027.28
+2023,Oceania,New Zealand,Chronic,7513774.40
+2022,Oceania,New Zealand,Antibiotic,7513401.25
+2023,Oceania,Australia,Antibiotic,7511998.70
+2021,South Asia,India,Cough_Cold,7510519.16
+2022,Middle East,UAE,Antipyretic,7507202.26
+2021,South Asia,Sri Lanka,Antipyretic,7500726.32
+2020,South Asia,India,Antipyretic,7494570.08
+2021,Europe,UK,Cough_Cold,7490159.37
+2022,Africa,Nigeria,Antipyretic,7488021.47
+2021,South Asia,Bangladesh,Chronic,7486979.51
+2020,South Asia,Bangladesh,Chronic,7485987.24
+2020,Europe,France,Antipyretic,7484417.18
+2020,East Asia,China,Vitamin,7472245.74
+2020,South Asia,India,Chronic,7470602.59
+2020,East Asia,China,Cough_Cold,7469229.71
+2023,Oceania,New Zealand,Cough_Cold,7469199.13
+2023,South America,Argentina,Antipyretic,7466137.81
+2021,East Asia,South Korea,Antipyretic,7464837.28
+2020,Europe,UK,Chronic,7451167.48
+2024,Oceania,Australia,Antipyretic,7446340.13
+2020,South Asia,India,Cough_Cold,7444698.76
+2024,South America,Argentina,Antipyretic,7440632.32
+2023,Middle East,UAE,Cough_Cold,7439909.05
+2021,East Asia,Japan,Chronic,7433133.55
+2022,North America,Canada,Vitamin,7432561.58
+2024,North America,USA,Cough_Cold,7424433.43
+2023,North America,USA,Vitamin,7420633.01
+2021,East Asia,South Korea,Vitamin,7416274.33
+2020,East Asia,Japan,Cough_Cold,7409845.04
+2023,South America,Brazil,Antibiotic,7403495.63
+2024,South America,Argentina,Vitamin,7396784.37
+2022,Oceania,Australia,Antibiotic,7383397.02
+2024,Middle East,Saudi Arabia,Cough_Cold,7380200.05
+2021,South Asia,Bangladesh,Cough_Cold,7368366.31
+2024,Oceania,Australia,Cough_Cold,7368300.00
+2025,Africa,Kenya,Vitamin,7361787.00
+2021,South Asia,Sri Lanka,Cough_Cold,7341855.87
+2022,North America,USA,Chronic,7339522.68
+2024,Oceania,New Zealand,Antipyretic,7320552.22
+2022,North America,Canada,Chronic,7320167.86
+2023,North America,Canada,Cough_Cold,7319613.41
+2021,East Asia,China,Cough_Cold,7317981.40
+2023,South America,Brazil,Vitamin,7317618.96
+2022,Oceania,Australia,Cough_Cold,7316190.35
+2023,South America,Brazil,Cough_Cold,7314063.72
+2025,North America,USA,Chronic,7314042.17
+2025,Oceania,Australia,Cough_Cold,7302258.01
+2024,Africa,Nigeria,Cough_Cold,7299286.13
+2025,Africa,Nigeria,Chronic,7295466.75
+2025,South America,Brazil,Antipyretic,7285103.68
+2023,North America,USA,Chronic,7282450.97
+2024,Middle East,Saudi Arabia,Vitamin,7279093.98
+2025,South America,Brazil,Chronic,7274040.41
+2025,North America,Canada,Antibiotic,7266056.39
+2020,South Asia,Bangladesh,Antibiotic,7259196.44
+2020,East Asia,Japan,Vitamin,7257603.55
+2024,Middle East,UAE,Cough_Cold,7257519.27
+2025,Oceania,New Zealand,Chronic,7254446.38
+2024,Middle East,UAE,Antibiotic,7252185.25
+2021,South Asia,India,Antibiotic,7244190.76
+2025,South America,Argentina,Vitamin,7244157.07
+2025,Africa,Nigeria,Cough_Cold,7229503.83
+2022,South America,Argentina,Chronic,7225560.22
+2025,South America,Brazil,Vitamin,7217423.58
+2025,Africa,Kenya,Antibiotic,7212203.89
+2022,Africa,Nigeria,Vitamin,7207475.38
+2021,East Asia,Japan,Antibiotic,7207333.82
+2025,South America,Brazil,Cough_Cold,7206085.48
+2020,East Asia,South Korea,Cough_Cold,7178380.36
+2025,South America,Argentina,Antibiotic,7178024.47
+2023,Oceania,New Zealand,Vitamin,7167683.18
+2020,East Asia,Japan,Antipyretic,7159830.27
+2024,North America,USA,Vitamin,7158913.75
+2021,Europe,UK,Antipyretic,7150074.57
+2023,Africa,Kenya,Antibiotic,7147524.87
+2025,Oceania,Australia,Chronic,7147293.21
+2022,Middle East,UAE,Chronic,7144429.68
+2023,Africa,Nigeria,Vitamin,7143585.47
+2022,North America,USA,Antibiotic,7143308.42
+2025,Oceania,Australia,Vitamin,7139709.66
+2025,Oceania,Australia,Antibiotic,7136099.78
+2021,East Asia,South Korea,Chronic,7130830.06
+2020,South Asia,Sri Lanka,Antipyretic,7115316.04
+2025,Africa,Kenya,Cough_Cold,7104748.11
+2024,Oceania,Australia,Vitamin,7097561.93
+2022,Africa,Kenya,Antibiotic,7076543.77
+2020,Europe,UK,Cough_Cold,7071404.42
+2023,Africa,Nigeria,Antipyretic,7063314.33
+2023,Middle East,Saudi Arabia,Antibiotic,7057013.79
+2020,East Asia,South Korea,Chronic,7055763.63
+2024,North America,Canada,Vitamin,7050303.94
+2020,South Asia,Sri Lanka,Cough_Cold,7034990.16
+2021,South Asia,India,Antipyretic,7033161.02
+2022,Oceania,New Zealand,Antipyretic,7032663.10
+2021,Europe,UK,Vitamin,7021556.10
+2025,Africa,Nigeria,Vitamin,6988330.69
+2022,Africa,Nigeria,Antibiotic,6987381.42
+2025,Middle East,Saudi Arabia,Antibiotic,6986266.55
+2023,Oceania,Australia,Vitamin,6982501.45
+2021,South Asia,Bangladesh,Vitamin,6979680.76
+2022,Oceania,New Zealand,Cough_Cold,6969755.26
+2024,North America,USA,Antibiotic,6961853.38
+2021,Europe,Germany,Antibiotic,6959493.67
+2024,North America,Canada,Antibiotic,6954514.57
+2025,North America,Canada,Vitamin,6948509.95
+2023,Middle East,UAE,Vitamin,6947730.68
+2023,South America,Argentina,Antibiotic,6947221.87
+2024,South America,Argentina,Chronic,6940299.70
+2025,Africa,Nigeria,Antibiotic,6939240.88
+2022,Middle East,Saudi Arabia,Cough_Cold,6925534.22
+2022,Oceania,New Zealand,Vitamin,6922370.67
+2025,Africa,Nigeria,Antipyretic,6921018.43
+2024,Africa,Nigeria,Antipyretic,6919139.01
+2025,Middle East,UAE,Cough_Cold,6916768.77
+2022,Oceania,Australia,Antipyretic,6912611.43
+2021,South Asia,India,Chronic,6912226.27
+2025,North America,Canada,Cough_Cold,6911007.93
+2025,Oceania,New Zealand,Antibiotic,6906870.05
+2020,Europe,UK,Vitamin,6902857.57
+2025,Oceania,Australia,Antipyretic,6902052.88
+2023,North America,USA,Cough_Cold,6898185.31
+2022,Oceania,New Zealand,Chronic,6897408.30
+2023,South America,Argentina,Vitamin,6893131.06
+2022,Oceania,Australia,Vitamin,6887650.96
+2022,South America,Brazil,Antipyretic,6881787.43
+2020,Europe,France,Chronic,6880889.64
+2024,Middle East,Saudi Arabia,Antipyretic,6875664.82
+2025,North America,USA,Cough_Cold,6874725.50
+2024,Middle East,Saudi Arabia,Antibiotic,6867780.37
+2021,East Asia,Japan,Cough_Cold,6860253.64
+2021,South Asia,Sri Lanka,Chronic,6855657.36
+2025,South America,Argentina,Antipyretic,6846293.63
+2022,South America,Argentina,Antipyretic,6839132.53
+2023,South America,Argentina,Cough_Cold,6838283.82
+2022,South America,Brazil,Antibiotic,6838207.42
+2024,Oceania,New Zealand,Cough_Cold,6836922.22
+2022,North America,Canada,Cough_Cold,6833112.49
+2022,Africa,Kenya,Cough_Cold,6827881.51
+2022,North America,Canada,Antibiotic,6824973.28
+2022,North America,USA,Vitamin,6816668.74
+2023,South America,Brazil,Antipyretic,6815288.55
+2025,North America,USA,Antipyretic,6813868.52
+2025,Middle East,UAE,Chronic,6811804.03
+2024,North America,Canada,Cough_Cold,6804559.59
+2025,Oceania,New Zealand,Cough_Cold,6802057.35
+2025,North America,USA,Vitamin,6801625.17
+2020,South Asia,Sri Lanka,Vitamin,6786285.72
+2024,Middle East,UAE,Chronic,6784085.54
+2025,Africa,Kenya,Chronic,6784023.57
+2024,Africa,Nigeria,Chronic,6777408.38
+2021,Europe,France,Antipyretic,6776361.59
+2022,South America,Argentina,Antibiotic,6776183.18
+2025,Middle East,UAE,Vitamin,6772584.80
+2025,Oceania,New Zealand,Vitamin,6762360.01
+2023,Africa,Kenya,Cough_Cold,6759899.78
+2024,Middle East,UAE,Antipyretic,6752946.80
+2023,Africa,Nigeria,Antibiotic,6725380.66
+2024,Africa,Kenya,Cough_Cold,6720320.09
+2020,South Asia,India,Vitamin,6712047.11
+2025,Middle East,Saudi Arabia,Chronic,6710144.10
+2023,Africa,Nigeria,Chronic,6705273.51
+2024,South America,Argentina,Cough_Cold,6705247.65
+2023,South America,Brazil,Chronic,6698794.35
+2023,Middle East,UAE,Antibiotic,6689685.62
+2024,Africa,Kenya,Antibiotic,6672916.30
+2023,South America,Argentina,Chronic,6669407.50
+2024,South America,Brazil,Cough_Cold,6666702.50
+2023,North America,Canada,Chronic,6663555.47
+2023,Oceania,Australia,Cough_Cold,6651208.41
+2022,Middle East,Saudi Arabia,Vitamin,6651136.90
+2023,Middle East,Saudi Arabia,Antipyretic,6637231.13
+2022,South America,Argentina,Cough_Cold,6636911.38
+2024,Africa,Nigeria,Vitamin,6630752.94
+2025,Middle East,UAE,Antipyretic,6628322.97
+2024,Middle East,UAE,Vitamin,6601682.77
+2022,Middle East,Saudi Arabia,Antipyretic,6594679.29
+2024,Africa,Kenya,Chronic,6577023.90
+2025,South America,Argentina,Chronic,6567398.40
+2023,Middle East,UAE,Chronic,6557883.91
+2020,Europe,Germany,Antibiotic,6554614.43
+2023,Oceania,New Zealand,Antibiotic,6541524.47
+2022,North America,USA,Cough_Cold,6531620.33
+2022,North America,USA,Antipyretic,6528697.72
+2024,Oceania,New Zealand,Vitamin,6527144.25
+2023,Oceania,Australia,Antipyretic,6515286.61
+2023,North America,Canada,Antipyretic,6515177.53
+2024,South America,Argentina,Antibiotic,6508481.73
+2023,Middle East,Saudi Arabia,Cough_Cold,6489738.54
+2024,Africa,Kenya,Vitamin,6481409.36
+2022,Africa,Nigeria,Chronic,6468895.61
+2022,Middle East,UAE,Antibiotic,6465896.33
+2025,North America,Canada,Chronic,6464565.80
+2024,Oceania,Australia,Antibiotic,6461068.25
+2022,Africa,Kenya,Chronic,6426103.33
+2024,North America,USA,Antipyretic,6415183.86
+2022,Middle East,UAE,Vitamin,6413532.05
+2022,South America,Brazil,Cough_Cold,6401208.49
+2022,Africa,Kenya,Antipyretic,6363546.59
+2023,North America,Canada,Antibiotic,6270278.01
+2024,North America,Canada,Chronic,6262500.28
+2021,Europe,Germany,Cough_Cold,6180771.42
+2022,South America,Argentina,Vitamin,5860620.19
+2024,East Asia,South Korea,Cough_Cold,5750579.93
+2025,South Asia,India,Cough_Cold,5731750.36
+2023,East Asia,South Korea,Antibiotic,5645381.05
+2022,South Asia,Sri Lanka,Chronic,5626905.87
+2024,Europe,France,Cough_Cold,5612059.39
+2023,Europe,Germany,Chronic,5580737.11
+2024,East Asia,China,Vitamin,5578383.47
+2024,South Asia,Sri Lanka,Chronic,5500484.08
+2022,East Asia,Japan,Cough_Cold,5464081.64
+2023,South Asia,India,Vitamin,5461928.33
+2023,South Asia,Bangladesh,Antipyretic,5458018.71
+2023,Europe,UK,Antipyretic,5449569.08
+2025,South Asia,Bangladesh,Antipyretic,5447826.77
+2023,Europe,UK,Cough_Cold,5407649.78
+2023,East Asia,China,Antibiotic,5406368.26
+2025,South Asia,Bangladesh,Cough_Cold,5397539.64
+2024,South Asia,Bangladesh,Antipyretic,5336381.82
+2022,South Asia,India,Antibiotic,5322531.62
+2023,Europe,Germany,Antipyretic,5321808.64
+2022,South Asia,Bangladesh,Chronic,5317969.97
+2024,East Asia,Japan,Chronic,5316846.03
+2025,East Asia,China,Cough_Cold,5290740.34
+2024,Europe,Germany,Antibiotic,5286694.64
+2024,South Asia,Sri Lanka,Cough_Cold,5280097.58
+2023,Europe,Germany,Antibiotic,5260916.95
+2024,South Asia,Sri Lanka,Antipyretic,5258649.59
+2022,East Asia,Japan,Vitamin,5245233.61
+2023,East Asia,South Korea,Vitamin,5199043.48
+2022,South Asia,Sri Lanka,Antibiotic,5195962.26
+2022,Europe,UK,Cough_Cold,5194193.80
+2025,Europe,France,Antipyretic,5168046.48
+2024,Europe,Germany,Antipyretic,5157523.59
+2022,South Asia,India,Cough_Cold,5139887.70
+2022,East Asia,China,Antipyretic,5138674.48
+2025,South Asia,Sri Lanka,Vitamin,5137858.60
+2022,Europe,UK,Antibiotic,5127518.50
+2023,East Asia,China,Chronic,5123796.02
+2022,East Asia,China,Cough_Cold,5119531.14
+2023,South Asia,Sri Lanka,Antibiotic,5119193.15
+2025,Europe,UK,Vitamin,5116691.63
+2022,Europe,France,Cough_Cold,5115424.72
+2023,East Asia,South Korea,Cough_Cold,5109653.35
+2022,Europe,Germany,Vitamin,5105118.26
+2022,South Asia,Bangladesh,Antibiotic,5094160.33
+2025,Europe,UK,Cough_Cold,5074317.49
+2023,Europe,Germany,Vitamin,5071408.91
+2022,East Asia,Japan,Antipyretic,5070208.73
+2022,Europe,UK,Chronic,5069031.68
+2024,Europe,France,Chronic,5056372.98
+2024,East Asia,South Korea,Antipyretic,5056115.76
+2025,South Asia,Sri Lanka,Antipyretic,5050767.28
+2024,Europe,UK,Antipyretic,5040604.85
+2024,South Asia,India,Chronic,5039421.52
+2024,Europe,France,Vitamin,5032234.97
+2023,South Asia,Bangladesh,Vitamin,5021568.24
+2024,East Asia,South Korea,Antibiotic,5016526.83
+2024,South Asia,Sri Lanka,Vitamin,4993079.12
+2024,South Asia,Sri Lanka,Antibiotic,4980018.80
+2022,East Asia,China,Antibiotic,4975884.49
+2022,Europe,Germany,Antibiotic,4972408.41
+2022,South Asia,Bangladesh,Antipyretic,4941642.02
+2023,South Asia,Sri Lanka,Chronic,4921115.58
+2023,South Asia,Sri Lanka,Vitamin,4913077.87
+2025,South Asia,Bangladesh,Antibiotic,4904092.96
+2024,Europe,UK,Cough_Cold,4899306.18
+2024,South Asia,India,Vitamin,4881251.46
+2024,South Asia,Bangladesh,Chronic,4878887.62
+2023,South Asia,Sri Lanka,Cough_Cold,4848840.88
+2022,East Asia,Japan,Antibiotic,4845633.77
+2024,East Asia,Japan,Antipyretic,4843956.87
+2022,East Asia,South Korea,Vitamin,4839984.57
+2022,Europe,France,Chronic,4835389.43
+2024,East Asia,Japan,Cough_Cold,4833464.60
+2025,East Asia,South Korea,Antipyretic,4817238.30
+2022,Europe,France,Antipyretic,4815864.93
+2023,East Asia,Japan,Cough_Cold,4815507.86
+2025,East Asia,China,Chronic,4811216.21
+2024,South Asia,India,Antibiotic,4808607.11
+2025,South Asia,Bangladesh,Vitamin,4808295.06
+2025,Europe,France,Vitamin,4798959.85
+2023,Europe,Germany,Cough_Cold,4793879.34
+2023,East Asia,China,Antipyretic,4793125.16
+2023,Europe,France,Vitamin,4768332.50
+2025,East Asia,South Korea,Chronic,4767862.14
+2023,South Asia,Bangladesh,Antibiotic,4765311.62
+2022,East Asia,China,Chronic,4738955.73
+2023,East Asia,China,Vitamin,4736963.92
+2022,South Asia,India,Vitamin,4734787.98
+2025,South Asia,India,Antibiotic,4733637.40
+2025,East Asia,China,Antipyretic,4733145.16
+2022,East Asia,Japan,Chronic,4731797.11
+2025,East Asia,China,Antibiotic,4728926.91
+2023,East Asia,Japan,Chronic,4725468.55
+2023,South Asia,Bangladesh,Chronic,4720877.83
+2025,Europe,UK,Chronic,4712858.01
+2022,South Asia,Sri Lanka,Cough_Cold,4704652.80
+2024,South Asia,Bangladesh,Antibiotic,4700064.98
+2023,Europe,France,Chronic,4694742.24
+2022,South Asia,Bangladesh,Vitamin,4688806.81
+2025,East Asia,South Korea,Vitamin,4687587.48
+2022,East Asia,South Korea,Antibiotic,4685719.99
+2024,South Asia,India,Cough_Cold,4680757.29
+2025,East Asia,South Korea,Cough_Cold,4678366.33
+2024,Europe,France,Antibiotic,4676956.33
+2023,Europe,UK,Antibiotic,4671705.28
+2024,East Asia,South Korea,Chronic,4670964.34
+2022,East Asia,South Korea,Chronic,4668089.12
+2023,East Asia,South Korea,Chronic,4665221.43
+2024,East Asia,South Korea,Vitamin,4662418.07
+2024,East Asia,China,Antibiotic,4653514.49
+2023,South Asia,India,Antipyretic,4650629.75
+2025,South Asia,Bangladesh,Chronic,4649668.91
+2024,Europe,Germany,Vitamin,4629977.83
+2023,South Asia,Sri Lanka,Antipyretic,4629368.73
+2023,Europe,UK,Vitamin,4628517.24
+2025,East Asia,Japan,Vitamin,4627872.98
+2025,Europe,Germany,Cough_Cold,4626062.87
+2023,Europe,UK,Chronic,4625421.88
+2024,Europe,UK,Vitamin,4616069.19
+2025,Europe,France,Chronic,4604805.07
+2024,East Asia,China,Cough_Cold,4603671.43
+2023,East Asia,China,Cough_Cold,4595213.79
+2022,Europe,France,Vitamin,4585656.76
+2022,Europe,UK,Antipyretic,4577641.85
+2022,Europe,Germany,Chronic,4575151.86
+2024,Europe,Germany,Chronic,4573259.29
+2024,East Asia,Japan,Antibiotic,4567447.65
+2025,South Asia,Sri Lanka,Antibiotic,4566226.65
+2025,South Asia,India,Antipyretic,4559454.99
+2025,South Asia,Sri Lanka,Chronic,4554435.22
+2025,East Asia,China,Vitamin,4553531.23
+2025,Europe,Germany,Chronic,4549626.47
+2024,Europe,UK,Antibiotic,4548069.22
+2025,East Asia,Japan,Chronic,4547579.65
+2025,East Asia,Japan,Antibiotic,4534331.06
+2023,East Asia,Japan,Vitamin,4525744.70
+2024,East Asia,Japan,Vitamin,4525532.04
+2023,South Asia,India,Antibiotic,4522470.12
+2023,South Asia,Bangladesh,Cough_Cold,4522339.26
+2025,Europe,Germany,Antibiotic,4514804.40
+2023,Europe,France,Antibiotic,4512308.14
+2024,Europe,France,Antipyretic,4506939.51
+2025,Europe,France,Antibiotic,4504345.64
+2022,East Asia,China,Vitamin,4497014.46
+2022,South Asia,Sri Lanka,Vitamin,4432400.41
+2025,Europe,Germany,Vitamin,4423994.08
+2024,Europe,UK,Chronic,4420555.31
+2022,South Asia,India,Antipyretic,4409939.32
+2023,East Asia,South Korea,Antipyretic,4407605.52
+2025,East Asia,Japan,Cough_Cold,4406526.28
+2025,East Asia,South Korea,Antibiotic,4355206.77
+2024,Europe,Germany,Cough_Cold,4354074.12
+2025,South Asia,India,Chronic,4351358.78
+2023,South Asia,India,Chronic,4339381.20
+2022,Europe,Germany,Cough_Cold,4329711.38
+2022,East Asia,South Korea,Cough_Cold,4327980.38
+2025,Europe,UK,Antibiotic,4318369.08
+2025,Europe,France,Cough_Cold,4288288.79
+2022,South Asia,Bangladesh,Cough_Cold,4276259.87
+2022,Europe,Germany,Antipyretic,4244567.60
+2025,South Asia,India,Vitamin,4228232.98
+2022,East Asia,South Korea,Antipyretic,4208144.37
+2024,South Asia,Bangladesh,Vitamin,4194763.95
+2024,East Asia,China,Chronic,4191040.60
+2023,East Asia,Japan,Antipyretic,4189113.30
+2025,East Asia,Japan,Antipyretic,4184241.17
+2022,South Asia,India,Chronic,4172863.74
+2023,Europe,France,Cough_Cold,4156459.83
+2025,Europe,UK,Antipyretic,4123503.50
+2023,Europe,France,Antipyretic,4123133.71
+2022,South Asia,Sri Lanka,Antipyretic,4111993.96
+2024,South Asia,Bangladesh,Cough_Cold,4093551.61
+2025,South Asia,Sri Lanka,Cough_Cold,4085540.03
+2025,Europe,Germany,Antipyretic,4061553.73
+2022,Europe,UK,Vitamin,4060297.63
+2024,South Asia,India,Antipyretic,3876093.27
+2022,Europe,France,Antibiotic,3874738.56
+2023,South Asia,India,Cough_Cold,3850448.66
+2024,East Asia,China,Antipyretic,3821584.78
+2023,East Asia,Japan,Antibiotic,3793333.36
